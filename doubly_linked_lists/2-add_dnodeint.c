@@ -1,7 +1,7 @@
 #include "lists.h"
 
 /**
- * add_dnodeint - Adds a new node at the beginning of a dlistint_t` list.
+ * add_dnodeint - Adds a new node at the beginning of a dlistint_t list.
  * @head: Pointer to the pointer to the head of the list_t list.
  * @n: Integer to be duplicated in the new node.
  *
